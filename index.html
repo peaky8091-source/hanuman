@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080704">
+  <title>Shri Sitaram | Hanuman Devotional</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="poster">
+    <div class="stars" aria-hidden="true"></div>
+    <header class="brand">
+      <p class="eyebrow">KALPAVANI</p>
+      <h1>श्री सीताराम</h1>
+      <p class="tagline">Chant with every note • Jai Shri Ram</p>
+    </header>
+
+    <section class="deity" aria-label="Hanuman devotional artwork">
+      <div class="orbit orbit-one"></div>
+      <div class="orbit orbit-two"></div>
+      <div class="orbit orbit-three"></div>
+      <svg class="chant-ring" viewBox="0 0 500 500" aria-hidden="true">
+        <defs><path id="textCircle" d="M250,250 m-205,0 a205,205 0 1,1 410,0 a205,205 0 1,1 -410,0"/></defs>
+        <text><textPath href="#textCircle">✦ श्री राम जय राम जय जय राम ✦ सीता राम हनुमते नमः ✦ जय बजरंगबली ✦</textPath></text>
+      </svg>
+      <img src="assets/hanuman-art.jpg" alt="Hanuman devotional artwork" class="hanuman">
+    </section>
+
+    <section class="music" aria-label="Devotional song player">
+      <div class="music-label"><span class="equalizer">♫</span><span id="musicStatus">DEVOTIONAL SONG • TAP TO PLAY</span></div>
+      <audio id="song" controls loop preload="auto" playsinline>
+        <source src="assets/original-song.mp3" type="audio/mpeg">
+        Your browser does not support audio playback.
+      </audio>
+      <p class="music-note">If music does not start automatically, tap anywhere once.</p>
+    </section>
+
+    <p class="jaap-label">JAAP</p>
+    <div class="counter"><span id="count">02</span><small> / 108</small></div>
+    <button class="jaap-button" id="jaapButton" type="button">राम नाम जपें</button>
+    <p class="footer">श्री राम जय राम जय जय राम</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
